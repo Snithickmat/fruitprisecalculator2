@@ -1,0 +1,57 @@
+<html>
+
+<head>
+    <title>
+        FRUIT PRISE CALCULATOR
+    </title>
+
+
+    <style>
+        body {
+            text-align: center;
+            background-color: aqua;
+            color: blueviolet;
+        }
+    </style>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+</head>
+
+
+<body>
+    <div class="input">
+        <input type="number" id="quantity">
+        <select name="operation" id="operators">
+
+            <option class="options" value="apple">apple</option>
+            <option class="options" value="banana">banana</option>
+            <option class="options" value="dragon fruit">dragon fruit</option>
+            <option class="options" value="pinapple">pinapple</option>
+            <option class="options" value="orange">orange</option>
+
+        </select>
+            <input type="number" id="prise">
+
+    </div>
+
+    <div>
+        <button onclick="calculation()">calculate prise</button>
+    </div>
+    <div>
+        <span id="result"></span>
+    </div>
+
+
+
+    <script>
+        function calculation() {
+            var fruitquantity = Number(document.getElementById("quantity").value)
+            var fruitprise = Number(document.getElementById("prise").value)
+            var total = fruitquantity * fruitprise
+            document.getElementById("result").innerHTML = "totalprise is " + total
+        }
+
+    </script>
+
+</body>
+
+</html>
